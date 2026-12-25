@@ -1,0 +1,28 @@
+name: Something does not work
+description: A bug in the app or on the website
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Issues are public. Leave out passwords, keys, real addresses and names of your servers, and hide them
+        in screenshots. Report a vulnerability to infradex@voir.dev instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Browser and system
+      placeholder: Firefox 150 on macOS
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots, the text of the error, how often it happens.

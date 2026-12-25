@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request access
+    url: https://infradex.dev
+    about: Infradex is open by invitation. Write to infradex@voir.dev from the address you want to sign in with.
+  - name: Report a vulnerability
+    url: https://github.com/VoirDev/infradex/security/policy
+    about: Please write to us instead of opening a public issue.
